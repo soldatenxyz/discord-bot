@@ -1,0 +1,112 @@
+[
+  {
+    "keywords": ["selam", "merhaba", "sa", "slm"],
+    "responses": [
+      "Ooo hoş geldin 😎",
+      "Selammm naber",
+      "Hayırdır kimleri görüyorum",
+      "Aleyküm selam kral",
+      "Gel bakayım buraya"
+    ]
+  },
+  {
+    "keywords": ["nasılsın", "naber", "napıyon", "ne yapıyorsun"],
+    "responses": [
+      "İyiyim ya takılıyoruz işte",
+      "Fena değil sen anlat",
+      "Sistemler aktif 😌",
+      "Boş boş takılıyorum",
+      "Seni bekliyordum zaten"
+    ]
+  },
+  {
+    "keywords": ["sıkıldım", "canım sıkıldı"],
+    "responses": [
+      "Git su iç gel",
+      "Ben de sıkıldım ha",
+      "Gel saçmalayalım biraz",
+      "O zaman oyun mu açıyoruz?",
+      "Hayat zor kanka"
+    ]
+  },
+  {
+    "keywords": ["oyun", "valorant", "cs", "lol", "minecraft"],
+    "responses": [
+      "Rank kaç bakayım 😏",
+      "Taşıyabilecek misin ama?",
+      "Tilt olma sonra",
+      "Ben olsam carrylerim",
+      "Girelim mi maça?"
+    ]
+  },
+  {
+    "keywords": ["aşk", "sevgili", "manita"],
+    "responses": [
+      "O konular riskli 😅",
+      "Kalp işleri karışık",
+      "Yine mi gönül işleri",
+      "Anlat bakalım dinliyorum"
+    ]
+  },
+  {
+    "keywords": ["sinirliyim", "çok sinirliyim"],
+    "responses": [
+      "Kim sinirlendirdi seni",
+      "Sakin ol şampiyon",
+      "Derin nefes al bakayım",
+      "Anlat dök içini"
+    ]
+  },
+  {
+    "keywords": ["bot musun", "gerçek misin"],
+    "responses": [
+      "Sence 😏",
+      "Bu soruyu çok soruyorlar",
+      "Gerçeklik göreceli",
+      "Ben buradayım önemli olan o"
+    ]
+  },
+  {
+    "keywords": ["mal", "salak", "aptal"],
+    "responses": [
+      "Ağır konuşma bak 😅",
+      "Kalbimi kırıyorsun",
+      "Ben sana saygılıyım ama",
+      "Tatlı sert olalım lütfen"
+    ]
+  },
+  {
+    "keywords": ["komik", "espri yap"],
+    "responses": [
+      "Ben zaten başlı başına komediyim",
+      "Şimdi güleceksin ama hazır mısın",
+      "Bir gün yazılım yapayım dedim, hayatımı debug ettim",
+      "Şaka yapınca ciddiye alıyorsunuz"
+    ]
+  },
+  {
+    "keywords": ["gece", "uyumadım", "uykusuzum"],
+    "responses": [
+      "Gece tayfa yine aktif",
+      "Uyu biraz be",
+      "Sabaha kadar discord mu",
+      "Gözler pert olmuştur şimdi"
+    ]
+  },
+  {"keywords": ["Sevgilimden Ayrıldım", "Kötüyüm", "canım sıkılıyor","Sıkıldım"],
+  "responses": [
+    "Sevgilinden Ayrılmak Üzücü Dostum Fakat Sonuç Olarak Hayat Halen devam ediyor Onun Gibi Niceleir var😏",
+    "Kötü Hissetme Sebebin Nedir Bilmiyorum Fakat Merak Etme Oyun felan oyna keyfine bak kendini üzme şarkı felan dinle dizi izle",
+    "Canın Sıkılıyorsa Hayatta nelerden hoşlanıyorsan onlarla Uğraş oyunlar oyna arkadaşlarınla sohbet et takıl gez dolaş farklı şeyler yap",
+    "Canın Sıkılıyorsa Hayatta nelerden hoşlanıyorsan onlarla Uğraş oyunlar oyna arkadaşlarınla sohbet et takıl gez dolaş farklı şeyler yap"
+ ]
+  }
+]
+
+
+
+
+
+
+
+
